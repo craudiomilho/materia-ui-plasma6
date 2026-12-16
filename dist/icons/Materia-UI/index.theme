@@ -1,0 +1,5 @@
+[Icon Theme]
+Name=Materia-UI
+Comment=PSX gloved-hand cursor from materia-ui
+Inherits=breeze_cursors,Adwaita
+Example=default

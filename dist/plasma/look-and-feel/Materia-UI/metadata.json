@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Materia-UI"
+            }
+        ],
+        "Category": "",
+        "Description": "Materia-UI — tema global inspirado no materia-ui (FF7 PSX): janelas azuis com bisel prateado, seleções ciano, fonte Reactor7 e decoração de janelas Aurorae.",
+        "EnabledByDefault": true,
+        "Id": "Materia-UI",
+        "License": "MIT",
+        "Name": "Materia-UI",
+        "Version": "1.0.0",
+        "Website": "https://github.com/bruceblay/materia-ui"
+    }
+}

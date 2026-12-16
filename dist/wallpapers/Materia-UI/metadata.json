@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Materia-UI"
+            }
+        ],
+        "Id": "Materia-UI",
+        "License": "MIT",
+        "Name": "Materia-UI (Materia Orbs)",
+        "Version": "1.0.0"
+    }
+}

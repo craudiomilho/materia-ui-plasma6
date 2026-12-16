@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Theme",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Materia-UI"
+            }
+        ],
+        "Category": "",
+        "Description": "Materia-UI — 1997 PSX FF7 Plasma style (dark navy windows, silver bevels, cyan labels)",
+        "EnabledByDefault": true,
+        "Id": "Materia-UI",
+        "License": "MIT",
+        "Name": "Materia-UI",
+        "Version": "1.0.0",
+        "Website": "https://github.com/bruceblay/materia-ui"
+    },
+    "X-Plasma-API": "5.0"
+}

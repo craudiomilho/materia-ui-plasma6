@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+<defs></defs>
+<g id="topleft" transform="translate(0,0)"><rect x="0" y="0" width="2" height="2" fill="none"/></g>
+<g id="top" transform="translate(2,0)"><rect x="0" y="0" width="20" height="2" fill="none"/></g>
+<g id="topright" transform="translate(22,0)"><rect x="0" y="0" width="2" height="2" fill="none"/></g>
+<g id="left" transform="translate(0,2)"><rect x="0" y="0" width="2" height="20" fill="none"/></g>
+<g id="center" transform="translate(2,2)"><rect x="0" y="0" width="20" height="20" fill="none"/></g>
+<g id="right" transform="translate(22,2)"><rect x="0" y="0" width="2" height="20" fill="none"/></g>
+<g id="bottomleft" transform="translate(0,22)"><rect x="0" y="0" width="2" height="2" fill="none"/></g>
+<g id="bottom" transform="translate(2,22)"><rect x="0" y="0" width="20" height="2" fill="none"/></g>
+<g id="bottomright" transform="translate(22,22)"><rect x="0" y="0" width="2" height="2" fill="none"/></g>
+<rect id="hint-top-margin" x="2" y="0" width="1" height="2" fill="#ff00ff" fill-opacity="0"/>
+<rect id="hint-bottom-margin" x="2" y="22" width="1" height="2" fill="#ff00ff" fill-opacity="0"/>
+<rect id="hint-left-margin" x="0" y="2" width="2" height="1" fill="#ff00ff" fill-opacity="0"/>
+<rect id="hint-right-margin" x="22" y="2" width="2" height="1" fill="#ff00ff" fill-opacity="0"/>
+</svg>

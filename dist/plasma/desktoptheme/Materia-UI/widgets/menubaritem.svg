@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="90" viewBox="0 0 44 90">
+<defs><linearGradient id="lin1" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2c58ec"/><stop offset="0.55" stop-color="#1c3ac0"/><stop offset="1" stop-color="#132580"/></linearGradient><linearGradient id="lin2" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#132680"/><stop offset="1" stop-color="#0a1346"/></linearGradient></defs>
+<g id="normal-topleft" transform="translate(0,0)"><rect x="0" y="0" width="2" height="2" fill="none"/></g>
+<g id="normal-top" transform="translate(2,0)"><rect x="0" y="0" width="40" height="2" fill="none"/></g>
+<g id="normal-topright" transform="translate(42,0)"><rect x="0" y="0" width="2" height="2" fill="none"/></g>
+<g id="normal-left" transform="translate(0,2)"><rect x="0" y="0" width="2" height="24" fill="none"/></g>
+<g id="normal-center" transform="translate(2,2)"><rect x="0" y="0" width="40" height="24" fill="none"/></g>
+<g id="normal-right" transform="translate(42,2)"><rect x="0" y="0" width="2" height="24" fill="none"/></g>
+<g id="normal-bottomleft" transform="translate(0,26)"><rect x="0" y="0" width="2" height="2" fill="none"/></g>
+<g id="normal-bottom" transform="translate(2,26)"><rect x="0" y="0" width="40" height="2" fill="none"/></g>
+<g id="normal-bottomright" transform="translate(42,26)"><rect x="0" y="0" width="2" height="2" fill="none"/></g>
+<rect id="normal-hint-top-margin" x="2" y="0" width="1" height="2" fill="#ff00ff" fill-opacity="0"/>
+<rect id="normal-hint-bottom-margin" x="2" y="26" width="1" height="2" fill="#ff00ff" fill-opacity="0"/>
+<rect id="normal-hint-left-margin" x="0" y="2" width="2" height="1" fill="#ff00ff" fill-opacity="0"/>
+<rect id="normal-hint-right-margin" x="42" y="2" width="2" height="1" fill="#ff00ff" fill-opacity="0"/>
+<g id="hover-topleft" transform="translate(0,31)"><rect x="0" y="0" width="3" height="3" fill="url(#lin1)"/><rect x="0" y="0" width="3" height="1" fill="#7cf4ff"/><rect x="0" y="0" width="1" height="3" fill="#38c8e8"/></g>
+<g id="hover-top" transform="translate(3,31)"><rect x="0" y="0" width="38" height="3" fill="url(#lin1)"/><rect x="0" y="0" width="38" height="1" fill="#7cf4ff"/></g>
+<g id="hover-topright" transform="translate(41,31)"><rect x="0" y="0" width="3" height="3" fill="url(#lin1)"/><rect x="0" y="0" width="3" height="1" fill="#7cf4ff"/><rect x="2" y="0" width="1" height="3" fill="#181a48"/></g>
+<g id="hover-left" transform="translate(0,34)"><rect x="0" y="0" width="3" height="22" fill="url(#lin1)"/><rect x="0" y="0" width="1" height="22" fill="#38c8e8"/></g>
+<g id="hover-center" transform="translate(3,34)"><rect x="0" y="0" width="38" height="22" fill="url(#lin1)"/></g>
+<g id="hover-right" transform="translate(41,34)"><rect x="0" y="0" width="3" height="22" fill="url(#lin1)"/><rect x="2" y="0" width="1" height="22" fill="#181a48"/></g>
+<g id="hover-bottomleft" transform="translate(0,56)"><rect x="0" y="0" width="3" height="3" fill="url(#lin1)"/><rect x="0" y="2" width="3" height="1" fill="#181a48"/><rect x="0" y="0" width="1" height="3" fill="#38c8e8"/></g>
+<g id="hover-bottom" transform="translate(3,56)"><rect x="0" y="0" width="38" height="3" fill="url(#lin1)"/><rect x="0" y="2" width="38" height="1" fill="#181a48"/></g>
+<g id="hover-bottomright" transform="translate(41,56)"><rect x="0" y="0" width="3" height="3" fill="url(#lin1)"/><rect x="0" y="2" width="3" height="1" fill="#181a48"/><rect x="2" y="0" width="1" height="3" fill="#181a48"/></g>
+<rect id="hover-hint-top-margin" x="3" y="31" width="1" height="3" fill="#ff00ff" fill-opacity="0"/>
+<rect id="hover-hint-bottom-margin" x="3" y="56" width="1" height="3" fill="#ff00ff" fill-opacity="0"/>
+<rect id="hover-hint-left-margin" x="0" y="34" width="3" height="1" fill="#ff00ff" fill-opacity="0"/>
+<rect id="hover-hint-right-margin" x="41" y="34" width="3" height="1" fill="#ff00ff" fill-opacity="0"/>
+<g id="pressed-topleft" transform="translate(0,62)"><rect x="0" y="0" width="3" height="3" fill="url(#lin2)"/><rect x="0" y="0" width="3" height="1" fill="#181a48"/><rect x="0" y="0" width="1" height="3" fill="#181a48"/></g>
+<g id="pressed-top" transform="translate(3,62)"><rect x="0" y="0" width="38" height="3" fill="url(#lin2)"/><rect x="0" y="0" width="38" height="1" fill="#181a48"/></g>
+<g id="pressed-topright" transform="translate(41,62)"><rect x="0" y="0" width="3" height="3" fill="url(#lin2)"/><rect x="0" y="0" width="3" height="1" fill="#181a48"/><rect x="2" y="0" width="1" height="3" fill="#181a48"/></g>
+<g id="pressed-left" transform="translate(0,65)"><rect x="0" y="0" width="3" height="22" fill="url(#lin2)"/><rect x="0" y="0" width="1" height="22" fill="#181a48"/></g>
+<g id="pressed-center" transform="translate(3,65)"><rect x="0" y="0" width="38" height="22" fill="url(#lin2)"/></g>
+<g id="pressed-right" transform="translate(41,65)"><rect x="0" y="0" width="3" height="22" fill="url(#lin2)"/><rect x="2" y="0" width="1" height="22" fill="#181a48"/></g>
+<g id="pressed-bottomleft" transform="translate(0,87)"><rect x="0" y="0" width="3" height="3" fill="url(#lin2)"/><rect x="0" y="2" width="3" height="1" fill="#38c8e8"/><rect x="0" y="0" width="1" height="3" fill="#181a48"/></g>
+<g id="pressed-bottom" transform="translate(3,87)"><rect x="0" y="0" width="38" height="3" fill="url(#lin2)"/><rect x="0" y="2" width="38" height="1" fill="#38c8e8"/></g>
+<g id="pressed-bottomright" transform="translate(41,87)"><rect x="0" y="0" width="3" height="3" fill="url(#lin2)"/><rect x="0" y="2" width="3" height="1" fill="#38c8e8"/><rect x="2" y="0" width="1" height="3" fill="#181a48"/></g>
+<rect id="pressed-hint-top-margin" x="3" y="62" width="1" height="3" fill="#ff00ff" fill-opacity="0"/>
+<rect id="pressed-hint-bottom-margin" x="3" y="87" width="1" height="3" fill="#ff00ff" fill-opacity="0"/>
+<rect id="pressed-hint-left-margin" x="0" y="65" width="3" height="1" fill="#ff00ff" fill-opacity="0"/>
+<rect id="pressed-hint-right-margin" x="41" y="65" width="3" height="1" fill="#ff00ff" fill-opacity="0"/>
+</svg>

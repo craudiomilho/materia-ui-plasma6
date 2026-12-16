@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=Materia-UI
+Comment=Materia-UI — 1997 PSX FF7 window decoration for Plasma 6
+Encoding=UTF-8
+Type=Service
+X-KDE-ServiceTypes=KDecoration
+X-KDE-PluginInfo-Author=Materia-UI
+X-KDE-PluginInfo-Email=
+X-KDE-PluginInfo-Name=Materia-UI
+X-KDE-PluginInfo-Version=1.0.0
+X-KDE-PluginInfo-License=MIT
+X-KDE-PluginInfo-EnabledByDefault=true
+X-KDE-PluginInfo-Category=Aurorae Theme
