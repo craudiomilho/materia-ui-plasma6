@@ -49,6 +49,9 @@ install_dir  "$DIST/plasma/look-and-feel/$THEME" "plasma/look-and-feel/$THEME"
 install_dir  "$DIST/aurorae/themes/$THEME" "aurorae/themes/$THEME"
 install_dir  "$DIST/fonts/$THEME" "fonts/$THEME"
 install_dir  "$DIST/wallpapers/$THEME" "wallpapers/$THEME"
+if [ -d "$DIST/sounds/$THEME" ]; then
+    install_dir "$DIST/sounds/$THEME" "sounds/$THEME"
+fi
 if [ -d "$DIST/icons/$THEME" ]; then
     install_dir "$DIST/icons/$THEME" "icons/$THEME"
 fi

@@ -23,8 +23,10 @@ SOFTWARE.
 ---
 Third-party assets bundled with this theme:
 
-- Sprites and design tokens derived from materia-ui
-  (https://github.com/bruceblay/materia-ui), MIT License.
+- Sprites, design tokens and the FF7 menu sound effects (converted to Ogg
+  Vorbis for the Materia-UI sound theme) derived from materia-ui
+  (https://github.com/bruceblay/materia-ui), MIT License / unofficial
+  non-commercial fan project.
 - Reactor7 font by Caveras (FontStruct) — Creative Commons
   Attribution-NonCommercial-ShareAlike 3.0. See assets/fonts/Reactor7-LICENSE.txt.
 - Silkscreen and Press Start 2P fonts — SIL Open Font License 1.1.

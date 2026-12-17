@@ -37,6 +37,9 @@ if command -v kwriteconfig6 >/dev/null 2>&1; then
     kwriteconfig6 --file kwinrc --group org.kde.kdecoration2 --key BorderSize Normal || true
     kwriteconfig6 --file kwinrc --group org.kde.kdecoration2 --key ButtonsOnLeft M || true
     kwriteconfig6 --file kwinrc --group org.kde.kdecoration2 --key ButtonsOnRight IAX || true
+    # Tema de sons (SFX do materia-ui)
+    kwriteconfig6 --file kdeglobals --group Sounds --key Theme "$THEME"
+    kwriteconfig6 --file kdeglobals --group Sounds --key Enable true
     # Fontes (Reactor7) — só se instaladas em ~/.local/share/fonts
     kwriteconfig6 --file kdeglobals --group General --key font "Reactor7,15,-1,5,50,0,0,0,0,0"
     kwriteconfig6 --file kdeglobals --group General --key menuFont "Reactor7,15,-1,5,50,0,0,0,0,0"
@@ -53,4 +56,6 @@ if command -v dbus-send >/dev/null 2>&1; then
 fi
 
 echo "Pronto! O tema $THEME foi aplicado."
+echo "Dica: o tema de sons '$THEME' pode ser testado em Configurações do Sistema > Tema de sons"
+echo "(ou: kcmshell6 kcm_soundtheme)."
 echo "Dica: o papel de parede 'Materia-UI (Materia Orbs)' está disponível em Configurações da Área de Trabalho."

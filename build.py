@@ -18,6 +18,7 @@ import theme_plasma  # noqa: E402
 import theme_aurorae  # noqa: E402
 import theme_misc  # noqa: E402
 import build_wallpaper  # noqa: E402
+import build_sounds  # noqa: E402
 
 DIST = os.path.join(ROOT, "dist")
 THEME_ID = "Materia-UI"
@@ -88,6 +89,9 @@ def main():
 
     print("* wallpaper")
     make_wallpaper()
+
+    print("* sound theme")
+    build_sounds.build()
 
     if shutil.which("xcursorgen"):
         print("* cursor theme")

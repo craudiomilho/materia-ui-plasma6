@@ -17,6 +17,7 @@ Tema completo para o **KDE Plasma 6** inspirado no [materia-ui](https://github.c
 | Cursor da luva PSX | `Materia-UI` | `~/.local/share/icons/Materia-UI` |
 | Fontes | Reactor7, Silkscreen, Press Start 2P | `~/.local/share/fonts/Materia-UI` |
 | Papel de parede 4K | `Materia-UI (Materia Orbs)` | `~/.local/share/wallpapers/Materia-UI` |
+| Tema de sons (SFX FF7) | `Materia-UI` | `~/.local/share/sounds/Materia-UI` |
 
 ### Destaques
 
@@ -27,6 +28,7 @@ Tema completo para o **KDE Plasma 6** inspirado no [materia-ui](https://github.c
 - **Fontes**: Reactor7 (texto da interface, menus e barras de título) e Silkscreen (rótulos pequenos). A fonte de terminal (`fixed`) não é alterada.
 - **Cursor**: a luva branca do FF7 (`assets/sprites/hand.png`) convertida para XCursor com tamanhos 24/48/72/96 px (nítida em HiDPI) e herança de `breeze_cursors`/`Adwaita` para os demais cursores.
 - **Papel de parede**: 3840×2160, fundo azul profundo com estrelas em pixel, anéis e os cinco orbes de materia.
+- **Tema de sons**: os 9 SFX de menu do FF7 do repositório [materia-ui](https://github.com/bruceblay/materia-ui) convertidos para Ogg Vorbis (`.oga`) e mapeados para os eventos do freedesktop/KDE — notificações (`toast`), erros/alertas (`error`), confirmação/informação (`confirm`), cancelar/fechar (`cancel`), abrir janela/diálogo (`modal-open`), maximizar/minimizar/dispositivos (`toggle-on`/`toggle-off`), login/sucesso (`save`), clique (`cursor`), além de uma demonstração (`theme-demo`).
 
 ## Instalação
 
@@ -51,6 +53,23 @@ Sem o passo 1, use direto `./install.sh && ./apply.sh`.
 
 O papel de parede é instalado como um pacote separado e não é aplicado automaticamente. Para usá-lo:
 **Clique com o botão direito na área de trabalho → Configurar Área de Trabalho → Papel de parede → Materia-UI (Materia Orbs)**.
+
+### Tema de sons
+
+O `apply.sh` já ativa o tema de sons (`kdeglobals → [Sounds] Theme=Materia-UI`). Para trocar, ouvir a demonstração ou desligar os sons de eventos:
+**Configurações do Sistema → Tema de sons** (ou `kcmshell6 kcm_soundtheme`). O tema herda `freedesktop` para eventos não mapeados.
+
+| Evento (exemplos) | Som do materia-ui |
+|---|---|
+| `message-new-instant`, `message`, `window-attention`, `battery-low` | `toast` |
+| `dialog-error`, `dialog-warning`, `network-connectivity-lost` | `error` |
+| `dialog-information`, `bell`, `dialog-ok` | `confirm` |
+| `window-close`, `dialog-cancel` | `cancel` |
+| `window-new`, `dialog-question` | `modal-open` |
+| `window-maximize`, `device-added`, `power-plug` | `toggle-on` |
+| `window-minimize`, `device-removed`, `power-unplug` | `toggle-off` |
+| `completion-success`, `desktop-login`, `trash-empty` | `save` |
+| `button-pressed`, `audio-volume-change` | `cursor` |
 
 ## Reverter / desinstalar
 
@@ -78,8 +97,9 @@ materia-ui-plasma6/
 │   ├── theme_misc.py        # esquema de cores, metadados e defaults do tema global
 │   ├── build_wallpaper.py   # gera o SVG do papel de parede
 │   ├── build_cursor.py      # gera o tema XCursor a partir do sprite da luva
+│   ├── build_sounds.py      # converte os SFX do materia-ui e monta o tema de sons
 │   └── make_preview.py      # monta as prévias (preview.png / fullscreenpreview.jpg)
-├── assets/                  # fontes (ttf/woff), sprites e licenças originais
+├── assets/                  # fontes (ttf/woff), sprites, SFX (mp3) e licenças originais
 ├── docs/                    # prévias para o README
 └── dist/                    # árvore pronta para instalar
 ```
@@ -90,10 +110,11 @@ materia-ui-plasma6/
 - **Esquema de cores**: `tools/theme_misc.py` (constantes `WIN_BG`, `SEL_BG`, `FOCUS`, etc.).
 - **Botões e ícones da decoração**: `tools/theme_aurorae.py` (grade `GLYPHS` e paletas `B_PALETTES`).
 - **Tamanho das fontes**: `FONT_UI`/`FONT_SMALL` em `tools/theme_misc.py` e as chaves equivalentes em `apply.sh` (padrão: Reactor7 15 pt).
+- **Ardour**: como o tema GTK interno do Ardour fixa tamanhos de 6–8 pt herdando a família do sistema, o Reactor7 pode ficar pequeno demais nele. Use `python3 tools/ardour-font-fix.py original` (volta à Noto Sans só nos estilos do Ardour) ou `reactor7` (Reactor7 ~1,25× maior) e `revert` para desfazer — ou ajuste a escala em Preferências → Aparência → “GUI and Font scaling”.
 
 ## Créditos e licenças
 
-- Inspirado em [**materia-ui**](https://github.com/bruceblay/materia-ui) (MIT) — sprites, paleta e tokens de design.
+- Inspirado em [**materia-ui**](https://github.com/bruceblay/materia-ui) (MIT) — sprites, paleta, tokens de design e os efeitos sonoros de menu do FF7 (`packages/react/sounds/`), convertidos para o tema de sons.
 - Fonte **Reactor7**, de Caveras (FontStruct) — Creative Commons Attribution-NonCommercial-ShareAlike 3.0 (`assets/fonts/Reactor7-LICENSE.txt`).
 - Fontes **Silkscreen** e **Press Start 2P** — SIL Open Font License (`assets/fonts/OFL.txt`).
 - Código e SVGs deste tema: MIT (`LICENSE`).

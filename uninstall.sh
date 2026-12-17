@@ -11,6 +11,7 @@ rm -rf "$DATA/color-schemes/MateriaUI.colors" \
        "$DATA/aurorae/themes/$THEME" \
        "$DATA/fonts/$THEME" \
        "$DATA/wallpapers/$THEME" \
+       "$DATA/sounds/$THEME" \
        "$DATA/icons/$THEME"
 
 if command -v fc-cache >/dev/null 2>&1; then

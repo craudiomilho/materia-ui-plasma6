@@ -188,6 +188,10 @@ smallestReadableFont={FONT_SMALL}
 [kdeglobals][KDE]
 widgetStyle=Breeze
 
+[kdeglobals][Sounds]
+Theme={THEME_ID}
+Enable=true
+
 [plasmarc][Theme]
 name={THEME_ID}
 

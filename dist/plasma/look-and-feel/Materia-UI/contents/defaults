@@ -8,6 +8,10 @@ smallestReadableFont=Silkscreen,7,-1,5,50,0,0,0,0,0
 [kdeglobals][KDE]
 widgetStyle=Breeze
 
+[kdeglobals][Sounds]
+Theme=Materia-UI
+Enable=true
+
 [plasmarc][Theme]
 name=Materia-UI
 
